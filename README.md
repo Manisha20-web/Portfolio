@@ -1,2 +1,2 @@
 # Portfolio
-Created using HTML, CSS &amp; JavaScript.
+Created using HTML.
